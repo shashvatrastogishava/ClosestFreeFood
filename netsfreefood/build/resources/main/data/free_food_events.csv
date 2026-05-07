@@ -1,0 +1,50 @@
+message_id,created_at_unix,created_at_readable,raw_text,food_type,location,availability_status,sender_hash,has_image,image_count,favorites_count
+177766521155521303,1777665211,2026-05-01 19:53:31,dunkin at communal kitchen gutmann secomd floor,unknown,gutmann,unknown,33d27315202a,True,1,0
+177630162134816678,1776301621,2026-04-16 01:07:01,Pattaya in the LGBT Center fridge!,unknown,LGBT Center,unknown,57ffc201488e,True,1,1
+177618612457038944,1776186124,2026-04-14 17:02:04,Wraps and sandwiches at the Palestra,wraps and sandwiches,Palestra,unknown,fb26c6f5e926,True,1,0
+177584398301751352,1775843983,2026-04-10 17:59:43,free good molecules facial cleanser outside of huntsman!,unknown,Huntsman,unknown,402b508b91ed,False,0,0
+177569486990627808,1775694869,2026-04-09 00:34:29,come to Houston we have some there too🤭,unknown,Houston,unknown,f50ce685d2a1,False,0,0
+177232310034583813,1772323100,2026-02-28 23:58:20,free snacks and treats at guttman kitchen floor 3,snacks,guttman kitchen,available,f085a38aa43e,False,0,0
+177104022728241158,1771040227,2026-02-14 03:37:07,it’s not at the gutmann dorm kitchen taejun i just checked,unknown,gutmann,unknown,098ec28cefd4,False,0,0
+177081743531596539,1770817435,2026-02-11 13:43:55,Handing out free celsius between gutmann and mcdonalds,celsius,between gutmann and mcdonalds,available,b3e316986e40,True,1,3
+176264333414583876,1762643334,2025-11-08 23:08:54,free food rm 240,free food,rm 240,unknown,6c598c182aa7,False,0,0
+176072061098210125,1760720610,2025-10-17 17:03:30,Free lemonade near Arch!,lemonade,Arch,available,90e2e6a067ba,False,0,0
+176071119791246161,1760711197,2025-10-17 14:26:37,Free donuts on locust right now!!,donuts,locust,available,7c11c47bf92b,False,0,0
+176036434053736873,1760364340,2025-10-13 14:05:40,"Considering moving off-campus next year or already signed a lease? The decision between on- and off-campus living is about more than just the rent cost. Join Financial Wellness @ Penn for a conversation about the key differences between on- and off-campus living, how to decide between the options, and how to plan for off-campus living. !!!!!FOOD WILL BE PROVIDED!!!!!
+
+When: October 20th from 6PM-7PM
+Where: The Student Service Center in the Franklin Building",free food,The Student Service Center,unknown,03c59393c4c1,True,1,0
+175944299041896724,1759442990,2025-10-02 22:09:50,In du bois ,unknown,du bois,unknown,26a8284e2e59,False,0,0
+175700575032884615,1757005750,2025-09-04 17:09:10,Free entire boxes of pizza in steinberg 351 ,pizza,steinberg 351,available,c3fc1ee1ad7d,False,0,0
+175694052398697074,1756940523,2025-09-03 23:02:03,8th floor huntsman,unknown,8th floor huntsman,unknown,c3fc1ee1ad7d,False,0,1
+174690570415727523,1746905704,2025-05-10 19:35:04,Free pizza in skirkanich basement (next to berger auditorium),pizza,skirkanich basement,available,8797df15d368,False,0,0
+174588549614398324,1745885496,2025-04-29 00:11:36,Free pizza bottom floor of huntsman by the stairs!,pizza,huntsman,available,3e3ac05d08f9,True,1,0
+174463584370310859,1744635843,2025-04-14 13:04:03,"Free lunch buffet at 11:45am inn at penn. 3 spots, dm me to confirm.",free food,inn at penn,available,974e711265d4,False,0,0
+174379706019834868,1743797060,2025-04-04 20:04:20,Bagels and croissants at Wilcaf,bagels and croissants,Wilcaf,unknown,0e7cf3074bcc,True,1,2
+174034095804535412,1740340958,2025-02-23 20:02:38,free food in gutmann 2nd floor kitchen,free food,gutmann,unknown,f50ce685d2a1,True,1,0
+173930755678111922,1739307556,2025-02-11 20:59:16,Ton of chocolate chip cookies and hot chocolate in front of Berger auditorium (Skirkanich bottom floor) - didn't take a pic of the actual serving trays but here's what I grabbed ,chocolate chip cookies and hot chocolate,Berger auditorium,unknown,d3d04104b98b,False,0,3
+173316637707566405,1733166377,2024-12-02 19:06:17,free salad outside houston,salad,houston,available,4d5e83b00d59,False,0,0
+173214949719758057,1732149497,2024-11-21 00:38:17,"Free food at the LGBT center till 9pm. Chicken, rice and veggies, 2 vegan pasta dishes, and cookies ","chicken, rice and veggies, 2 vegan pasta dishes, cookies",LGBT center,available,1eaf03199d3d,True,1,5
+173204228123331084,1732042281,2024-11-19 18:51:21,free chips and hummus in Houston Hall of Flags (Penn Sustainability Event),chips and hummus,Houston Hall,unknown,b11ceb855bc2,False,0,0
+173169578997401553,1731695789,2024-11-15 18:36:29,Stop by 3809 Walnut until 2:45 for El Taco ,El Taco,3809 Walnut,available,f5e2c7581da1,False,0,0
+173161057322707475,1731610573,2024-11-14 18:56:13,free boxed sandwiches at the lgbt center,boxed sandwiches,lgbt center,available,898170be0736,False,0,0
+173154595685135816,1731545956,2024-11-14 00:59:16,Hummus grill in huntsman f95,hummus,huntsman f95,unknown,559e81ff59df,True,1,2
+172936885777941650,1729368857,2024-10-19 20:14:17,Hotdogs and hamburgers outside Dubois,hotdogs and hamburgers,Dubois,unknown,6ad5f68aae2c,True,2,0
+172901411654496751,1729014116,2024-10-15 17:41:56,Free custom gourmet cookies for climate week at the tent near VP/button! 3:30-4:30 pm ,custom gourmet cookies,tent near VP/button,available,aaac447ab8df,False,0,0
+172660256441286162,1726602564,2024-09-17 19:49:24,"This is currently on 40th between Walnut and Spruce, didn’t have time to stop so not sure if theres any “catch”",unknown,40th between Walnut and Spruce,unknown,fbf58cefff30,True,1,1
+172658972815785057,1726589728,2024-09-17 16:15:28,Please avoid the red one that is right opposite to the Wawa on 38th and spruce. Everyone I know (including me) has gotten some stomach bug and fallen ill from their food.,unknown,Wawa on 38th and spruce,unknown,e81c21a3fc31,False,0,3
+172617743114199380,1726177431,2024-09-12 21:43:51,Free boba near hello world ,boba,hello world,unknown,81e80effb407,False,0,0
+172600835224711966,1726008352,2024-09-10 22:45:52,free food houston hall of flags,free food,houston hall,unknown,5cfc6b509e46,False,0,0
+171569370756695973,1715693707,2024-05-14 13:35:07,"Not food but still free - mini wooden easles, cleaning brush, new/like new perfumed, unopened eye wash, new toothbrush holder box thing lmao also in a paper bag outside 1806. Some of the food is still here too (mac and cheese, tea, sesame seeds)","mac and cheese, tea, sesame seeds",1806,available,2c01f5228281,True,1,3
+171478625261948379,1714786252,2024-05-04 01:30:52,Lots of muffins and pancakes at Houston Hall,muffins and pancakes,Houston Hall,available,47174830dfe1,True,1,2
+171278701189732117,1712787011,2024-04-10 22:10:11,"I was given very wrinkly, and kind of discoloured oranges. I am personally not going to eat them and don’t have a use for them so if anybody wants them theyre in the van pelt first floor kitchen of Gregory.",oranges,van pelt first floor kitchen of Gregory,available,61ef4bcb6be0,False,0,0
+171159739939453595,1711597399,2024-03-28 03:43:19,Free food outside huntsman 360,free food,huntsman 360,unknown,e98dd2aaaec9,False,0,1
+171113445831420984,1711134458,2024-03-22 19:07:38,free coffee and pastries in cohen 311,coffee and pastries,cohen 311,unknown,20af7c356d8c,False,0,0
+170916675083444221,1709166750,2024-02-29 00:32:30,"LOTS OF free food in houston hall -pattaya, virasat, 48th street grille, el merkury AND MORE. no lines anymore!!! big portions",unknown,houston hall,available,84bcc61ae23a,False,0,4
+170898597731253242,1708985977,2024-02-26 22:19:37,"Plates, Tupperware, olive oil, dish rack in Harrison 5th floor common room.",unknown,Harrison 5th floor common room,unknown,04ef72feb0dc,False,0,2
+170751619882974920,1707516198,2024-02-09 22:03:18,Axis Pizza and New Delhi in the Dubois refrigerator (come to the kitchen) ,pizza,Dubois refrigerator,available,026e2fa40e51,False,0,2
+170744238445641498,1707442384,2024-02-09 01:33:04,"Penn undergraduate criminology Society has really big pizza from Allegro’s, pepperoni on the side, and chips, popcorn, and stuff. Gregory College House Class of ‘25 basement. You have to hang out for at least 10 minutes if you’re gonna eat.","pizza, chips, popcorn",Gregory College House,available,61ef4bcb6be0,True,1,2
+170630315210823277,1706303152,2024-01-26 21:05:52,cinnamon raisin bagels outside wilcaf,cinnamon raisin bagels,wilcaf,unknown,dfd46978ef81,False,0,0
+170551770917792040,1705517709,2024-01-17 18:55:09,Free red velvet flavored mini-cupcakes at G/F Houston Hall! Take as much as you want!,red velvet flavored mini-cupcakes,G/F Houston Hall,available,043cb10fc1df,True,1,4
+170225019252959234,1702250192,2023-12-10 23:16:32,Lots of pizza in the lauder media room (111),pizza,lauder media room,available,6d855d8d6780,False,0,1
+169991868925735708,1699918689,2023-11-13 23:38:09,Dig is giving free brownies and cookies at the palestra for the basketball game,brownies and cookies,the palestra,available,e04641dae8d2,False,0,1

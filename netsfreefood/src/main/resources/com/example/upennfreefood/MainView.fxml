@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.shape.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.upennfreefood.HelloController"
+            stylesheets="@style.css">
+
+    <!-- ── TOP HEADER BAR ── -->
+    <top>
+        <HBox styleClass="header" alignment="CENTER_LEFT" spacing="12">
+            <padding><Insets top="12" right="16" bottom="12" left="16"/></padding>
+            <Label text="✦" styleClass="header-star"/>
+            <VBox spacing="1">
+                <Label text="Free Food @ Penn" styleClass="header-title"/>
+                <Label text="Find the best free food on campus right now" styleClass="header-sub"/>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+            <!-- Location picker -->
+            <Label text="You are at:" styleClass="header-loc-label"/>
+            <ComboBox fx:id="locationCombo" styleClass="loc-combo" onAction="#onLocationChanged"/>
+            <Button text="⟳  Refresh" styleClass="refresh-btn" onAction="#onRefresh"/>
+        </HBox>
+    </top>
+
+    <!-- ── CENTRE: sidebar + map ── -->
+    <center>
+        <HBox>
+
+            <!-- LEFT SIDEBAR -->
+            <VBox styleClass="sidebar" prefWidth="320" minWidth="300">
+
+                <!-- Best Option card -->
+                <VBox styleClass="best-card" spacing="10">
+                    <HBox alignment="CENTER_LEFT" spacing="8">
+                        <Label text="★ BEST OPTION" styleClass="best-label"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="bestScoreLabel" styleClass="score-badge" text="Score: —"/>
+                    </HBox>
+
+                    <Label fx:id="bestFoodLabel"     styleClass="best-food-name" text="—"
+                           wrapText="true"/>
+                    <Label fx:id="bestLocationLabel" styleClass="best-location"  text="—"
+                           wrapText="true"/>
+
+                    <!-- 3 info chips -->
+                    <HBox spacing="8">
+                        <VBox styleClass="chip" alignment="CENTER" HBox.hgrow="ALWAYS">
+                            <Label text="📍 Building" styleClass="chip-label"/>
+                            <Label fx:id="bestBuildingChip" text="—" styleClass="chip-value" wrapText="true"/>
+                        </VBox>
+                        <VBox styleClass="chip" alignment="CENTER" HBox.hgrow="ALWAYS">
+                            <Label text="🚶 Walk time" styleClass="chip-label"/>
+                            <Label fx:id="bestWalkChip" text="—" styleClass="chip-value"/>
+                        </VBox>
+                        <VBox styleClass="chip" alignment="CENTER" HBox.hgrow="ALWAYS">
+                            <Label text="🕐 Posted" styleClass="chip-label"/>
+                            <Label fx:id="bestPostedChip" text="—" styleClass="chip-value" wrapText="true"/>
+                        </VBox>
+                    </HBox>
+
+                    <Button text="🚶  GO NOW!" styleClass="go-btn" maxWidth="Infinity"
+                            onAction="#onGoNow"/>
+                </VBox>
+
+                <!-- Other options list header -->
+                <HBox styleClass="other-header" alignment="CENTER_LEFT" spacing="6">
+                    <Label text="🥈 Other Options" styleClass="other-title"/>
+                </HBox>
+
+                <!-- Scrollable list -->
+                <ScrollPane fx:id="otherScroll" fitToWidth="true" VBox.vgrow="ALWAYS"
+                            styleClass="other-scroll">
+                    <VBox fx:id="otherList" styleClass="other-list" spacing="0"/>
+                </ScrollPane>
+
+            </VBox>
+
+            <!-- RIGHT: MAP CANVAS -->
+            <StackPane VBox.vgrow="ALWAYS" HBox.hgrow="ALWAYS" fx:id="mapPane"
+                       styleClass="map-pane">
+                <!-- Map is drawn programmatically in controller -->
+                <Pane fx:id="mapCanvas" maxWidth="Infinity" maxHeight="Infinity"/>
+                <!-- Status bar -->
+                <Label fx:id="statusLabel" text="Loading…" styleClass="status-label"
+                       StackPane.alignment="BOTTOM_CENTER"/>
+            </StackPane>
+
+        </HBox>
+    </center>
+
+    <!-- ── BOTTOM STATUS BAR ── -->
+    <bottom>
+        <HBox styleClass="footer" alignment="CENTER" spacing="6">
+            <padding><Insets top="6" bottom="6"/></padding>
+            <Label text="🎓 Built for hungry Penn students  •  Data from Penn Free Food GroupMe"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="footerCount" text=""/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

@@ -1,0 +1,139 @@
+/* ── Base ── */
+.root { -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; -fx-font-size: 13px; }
+
+/* ── Header ── */
+.header { -fx-background-color: linear-gradient(to right, #c0392b, #8e24aa); }
+.header-star  { -fx-text-fill: #f1c40f; -fx-font-size: 22px; }
+.header-title { -fx-text-fill: white;   -fx-font-size: 17px; -fx-font-weight: bold; }
+.header-sub   { -fx-text-fill: rgba(255,255,255,0.8); -fx-font-size: 11px; }
+.header-loc-label { -fx-text-fill: rgba(255,255,255,0.85); -fx-font-size: 12px; }
+.loc-combo {
+    -fx-background-color: rgba(255,255,255,0.2);
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: rgba(255,255,255,0.4);
+    -fx-border-width: 1;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-padding: 4 10 4 10;
+}
+.loc-combo .list-cell { -fx-text-fill: #222; }
+.refresh-btn {
+    -fx-background-color: rgba(255,255,255,0.2);
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: rgba(255,255,255,0.45);
+    -fx-border-width: 1;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-cursor: hand;
+    -fx-padding: 6 14 6 14;
+}
+.refresh-btn:hover { -fx-background-color: rgba(255,255,255,0.32); }
+
+/* ── Sidebar ── */
+.sidebar {
+    -fx-background-color: #fafafa;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 1 0 0;
+}
+
+/* ── Best card ── */
+.best-card {
+    -fx-background-color: #fffde7;
+    -fx-border-color: #f9c74f;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 14 14 14 14;
+}
+.best-label { -fx-text-fill: #b8860b; -fx-font-size: 11px; -fx-font-weight: bold; }
+.score-badge {
+    -fx-background-color: #27ae60;
+    -fx-background-radius: 12;
+    -fx-text-fill: white;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10 3 10;
+}
+.best-food-name { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #222; }
+.best-location  { -fx-font-size: 12px; -fx-text-fill: #555; }
+
+/* chips */
+.chip {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-padding: 6 4 6 4;
+}
+.chip-label { -fx-font-size: 10px; -fx-text-fill: #888; }
+.chip-value { -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #222; -fx-alignment: CENTER; }
+
+.go-btn {
+    -fx-background-color: #e6a817;
+    -fx-background-radius: 8;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 10 0 10 0;
+}
+.go-btn:hover { -fx-background-color: #d4930a; }
+
+/* ── Other options ── */
+.other-header {
+    -fx-padding: 10 14 8 14;
+    -fx-background-color: #fafafa;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 0 1 0;
+}
+.other-title { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #333; }
+
+.other-scroll { -fx-background-color: transparent; -fx-background: transparent; }
+.other-scroll > .viewport { -fx-background-color: transparent; }
+.other-list { -fx-background-color: #fafafa; }
+
+/* individual other-option rows */
+.other-row {
+    -fx-padding: 10 14 10 14;
+    -fx-border-color: #ebebeb;
+    -fx-border-width: 0 0 1 0;
+    -fx-cursor: hand;
+    -fx-background-color: transparent;
+}
+.other-row:hover { -fx-background-color: #f0f0f0; }
+.other-row.selected { -fx-background-color: #e8f4fd; }
+.other-rank  { -fx-background-color: #f9c74f; -fx-background-radius: 50; -fx-alignment: CENTER;
+               -fx-min-width: 24; -fx-min-height: 24; -fx-max-width: 24; -fx-max-height: 24;
+               -fx-font-weight: bold; -fx-font-size: 11px; }
+.other-food  { -fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #222; }
+.other-loc   { -fx-font-size: 11px; -fx-text-fill: #777; }
+.other-score-pill {
+    -fx-background-color: #e8f4fd;
+    -fx-background-radius: 12;
+    -fx-text-fill: #1a6fa8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 8 2 8;
+}
+
+/* ── Map ── */
+.map-pane { -fx-background-color: white; }
+.status-label {
+    -fx-text-fill: #555;
+    -fx-font-size: 11px;
+    -fx-padding: 4 10 4 10;
+    -fx-background-color: rgba(255,255,255,0.75);
+    -fx-background-radius: 8;
+    -fx-translate-y: -8;
+}
+
+/* ── Footer ── */
+.footer {
+    -fx-background-color: #f5f5f5;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 5 14 5 14;
+    -fx-font-size: 11px;
+    -fx-text-fill: #888;
+}
